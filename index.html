@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Danger Chat</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <div class="username-modal" id="usernameModal">
+    <div class="modal-card glass">
+      <p class="modal-tag">Danger Chat</p>
+      <h1>Assalomu alaykum 👋</h1>
+      <p class="modal-text">
+        Chatga kirish uchun avval <strong>username</strong> kiriting.
+      </p>
+      <div class="input-wrap">
+        <input type="text" id="usernameInput" placeholder="Username yozing..." maxlength="20" />
+        <button id="saveUsernameBtn" class="btn primary">Kirish</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="topbar glass">
+    <div class="brand-wrap">
+      <div class="brand-mark">D</div>
+      <div>
+        <p class="brand-mini">Danger Azi Coding</p>
+        <h2 class="brand-title">Danger Chat</h2>
+      </div>
+    </div>
+
+    <div class="top-actions">
+      <span class="user-badge" id="currentUserBadge">User</span>
+    </div>
+  </header>
+
+  <main class="app">
+    <section class="chat-panel glass">
+      <div class="chat-header">
+        <div>
+          <p class="room-tag">Umumiy chat</p>
+          <h3>Hamma shu yerda yozadi</h3>
+        </div>
+      </div>
+
+      <div class="messages" id="messages"></div>
+
+      <div class="emoji-panel glass" id="emojiPanel">
+        <button class="emoji-item">😀</button>
+        <button class="emoji-item">😂</button>
+        <button class="emoji-item">😍</button>
+        <button class="emoji-item">🔥</button>
+        <button class="emoji-item">👍</button>
+        <button class="emoji-item">❤️</button>
+        <button class="emoji-item">😎</button>
+        <button class="emoji-item">🤝</button>
+        <button class="emoji-item">🎉</button>
+        <button class="emoji-item">🚀</button>
+        <button class="emoji-item">💻</button>
+        <button class="emoji-item">😅</button>
+      </div>
+
+      <div class="composer glass">
+        <button class="circle-btn" id="toggleEmojiBtn" title="Emoji">😊</button>
+        <textarea id="messageInput" placeholder="Xabar yozing..." rows="1"></textarea>
+        <button class="circle-btn voice" id="recordBtn" title="Ovoz yozish">🎙️</button>
+        <button class="send-btn" id="sendBtn">Yuborish</button>
+      </div>
+
+      <div class="record-status" id="recordStatus">Ovoz yozish o‘chiq</div>
+    </section>
+  </main>
+
+  <template id="messageTemplate">
+    <div class="message">
+      <div class="message-head">
+        <div>
+          <span class="msg-user"></span>
+          <span class="msg-time"></span>
+        </div>
+        <button class="delete-btn">O‘chirish</button>
+      </div>
+      <div class="msg-text"></div>
+      <audio class="msg-audio" controls hidden></audio>
+    </div>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
